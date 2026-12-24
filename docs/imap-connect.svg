@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="920" height="390" rx="18" fill="#f1f5fb"/>
+<rect x="24" y="22" width="872" height="90" rx="12" fill="#fff"/>
+<text x="48" y="76" fill="#142f50" font-size="23" font-weight="700" text-anchor="start">QQ 邮箱</text>
+<text x="202" y="76" fill="#506782" font-size="19" font-weight="500" text-anchor="start">概览</text>
+<rect x="270" y="46" width="96" height="42" rx="9" fill="#e6f0ff"/>
+<text x="318.0" y="74" fill="#1161d5" font-size="19" font-weight="600" text-anchor="middle">设置</text>
+<text x="623" y="76" fill="#506782" font-size="18" font-weight="500" text-anchor="start">未连接</text>
+<rect x="720" y="46" width="150" height="42" rx="9" fill="#1161d5"/>
+<text x="795.0" y="74" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">连接邮箱</text>
+<g transform="translate(0 124)">
+<rect x="24" y="22" width="412" height="222" rx="12" fill="#fff"/>
+<text x="48" y="65" fill="#142f50" font-size="21" font-weight="650" text-anchor="start">01   QQ 邮箱或 Foxmail 地址</text>
+<rect x="484" y="22" width="412" height="222" rx="12" fill="#fff"/>
+<text x="508" y="65" fill="#142f50" font-size="21" font-weight="650" text-anchor="start">02   输入新生成的客户端授权码</text>
+<text x="460" y="142" fill="#1161d5" font-size="31" font-weight="600" text-anchor="middle">→</text>
+<rect x="48" y="93" width="364" height="54" rx="8" fill="#eef4fc"/>
+<text x="64" y="128" fill="#142f50" font-size="22" font-weight="500" text-anchor="start">example@qq.com</text>
+<rect x="151" y="176" width="96" height="42" rx="9" fill="#edf1f7"/>
+<text x="199.0" y="204" fill="#506782" font-size="19" font-weight="600" text-anchor="middle">取消</text>
+<rect x="262" y="176" width="150" height="42" rx="9" fill="#1161d5"/>
+<text x="337.0" y="204" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">继续</text>
+<rect x="508" y="93" width="364" height="54" rx="8" fill="#eef4fc"/>
+<text x="524" y="128" fill="#142f50" font-size="22" font-weight="500" text-anchor="start">••••••••••••••••</text>
+<rect x="611" y="176" width="96" height="42" rx="9" fill="#edf1f7"/>
+<text x="659.0" y="204" fill="#506782" font-size="19" font-weight="600" text-anchor="middle">取消</text>
+<rect x="722" y="176" width="150" height="42" rx="9" fill="#1161d5"/>
+<text x="797.0" y="204" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">验证并启用</text>
+</g>
+</svg>

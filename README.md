@@ -13,7 +13,9 @@ codex plugin marketplace add "$PWD"
 codex plugin add qq-mail-watch@qq-mail-local
 ```
 
-打开侧边栏「QQ 邮箱 → 设置 → 打开本机授权」，在 Mac 弹窗输入邮箱地址和客户端授权码。安装包不含邮件数据或授权信息；每台 Mac 单独授权。
+首次使用请看 **[IMAP 登录图解｜获取授权码并连接 QQ 邮箱](docs/imap-login.md)**。
+
+在 Codex 侧边栏打开「QQ 邮箱 → 设置 → 连接邮箱」，按 Mac 弹窗提示依次输入邮箱地址和客户端授权码。每台 Mac 单独授权，请勿把授权码发到聊天中。
 
 ## 查看邮件
 

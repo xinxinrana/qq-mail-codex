@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="920" height="290" rx="18" fill="#f1f5fb"/>
+<rect x="24" y="22" width="872" height="246" rx="12" fill="#fff"/>
+<text x="52" y="69" fill="#142f50" font-size="25" font-weight="700" text-anchor="start">邮箱设置</text>
+<rect x="46" y="99" width="165" height="42" rx="9" fill="#e6f0ff"/>
+<text x="128.5" y="127" fill="#1161d5" font-size="19" font-weight="600" text-anchor="middle">账号与安全</text>
+<rect x="237" y="46" width="2" height="199" rx="12" fill="#e6edf5"/>
+<text x="270" y="71" fill="#1161d5" font-size="22" font-weight="650" text-anchor="start">安全设置</text>
+<rect x="270" y="84" width="88" height="3" rx="12" fill="#1161d5"/>
+<text x="270" y="136" fill="#142f50" font-size="19" font-weight="500" text-anchor="start">POP3 / IMAP / SMTP / Exchange / CardDAV / CalDAV 服务</text>
+<text x="270" y="204" fill="#077559" font-size="18" font-weight="600" text-anchor="start">已开启</text>
+<rect x="710" y="176" width="152" height="42" rx="9" fill="#1161d5"/>
+<text x="786.0" y="204" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">生成授权码</text>
+<text x="270" y="239" fill="#506782" font-size="17" font-weight="500" text-anchor="start">如果服务尚未开启，请先点击「开启服务」。</text>
+</svg>
